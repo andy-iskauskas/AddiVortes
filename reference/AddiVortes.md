@@ -1,4 +1,4 @@
-# Fit AddiVortes regression model
+# Fit an AddiVortes regression model
 
 The AddiVortes model is a Bayesian nonparametric regression model that
 uses a tessellation to model the relationship between the covariates and
@@ -132,7 +132,9 @@ AddiVortes(
 ## Value
 
 An AddiVortes object containing the posterior samples of the
-tessellations, dimensions and predictions.
+tessellations, dimensions and predictions, plus per-iteration trace
+statistics used by
+[`traceplots()`](https://johnpaulgosling.github.io/AddiVortes/reference/traceplots.md).
 
 ## Examples
 
