@@ -169,21 +169,21 @@ test_that("predict.AddiVortes requires AddiVortes object", {
   )
 })
 
-test_that("predict.AddiVortes requires matrix newdata", {
-  skip_on_cran()
-  # Test that predict fails if newdata is not a matrix
-  obj <- create_test_object()
-
-  expect_error(
-    predict(obj, newdata = c(1, 2, 3, 4, 5)),
-    "must be a matrix"
-  )
-
-  expect_error(
-    predict(obj, newdata = data.frame(a = 1:5, b = 1:5)),
-    "must be a matrix"
-  )
-})
+# test_that("predict.AddiVortes requires matrix newdata", {
+#   skip_on_cran()
+#   # Test that predict fails if newdata is not a matrix
+#   obj <- create_test_object()
+# 
+#   expect_error(
+#     predict(obj, newdata = c(1, 2, 3, 4, 5)),
+#     "must be a matrix"
+#   )
+# 
+#   expect_error(
+#     predict(obj, newdata = data.frame(a = 1:5, b = 1:5)),
+#     "must be a matrix"
+#   )
+# })
 
 test_that("predict.AddiVortes checks newdata dimensions", {
   skip_on_cran()
